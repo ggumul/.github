@@ -1,8 +1,18 @@
+![Ggumul Engineering](https://raw.githubusercontent.com/ggumul/.github/main/assets/banner.svg)
+
 # Ggumul — Backend, Full-Stack & Kubernetes Platform Engineering
 
 Production backend, web/mobile, and Kubernetes GitOps engineering based in South Korea (UTC+9).
 
 **Core stack:** Kotlin, Spring Boot, NestJS, Node.js, TypeScript, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes (K3s, AWS EKS), Argo CD, GitLab CI, Jenkins, Flutter, Playwright, and Python (automation & static analysis).
+
+## Featured Open-Source Repositories
+
+| Repository | Focus | CI |
+| --- | --- | --- |
+| [csv-order-reconciler](https://github.com/ggumul/csv-order-reconciler) | Zero-dependency Node.js CLI & library for EN/KO payment vs. order CSV checks | [![CI](https://github.com/ggumul/csv-order-reconciler/actions/workflows/ci.yml/badge.svg)](https://github.com/ggumul/csv-order-reconciler/actions/workflows/ci.yml) |
+| [arch-guard-lite](https://github.com/ggumul/arch-guard-lite) | Zero-dependency Python static boundary analyzer (TS/JS, Kotlin/Java, baseline, SARIF/JUnit) | [![CI](https://github.com/ggumul/arch-guard-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/ggumul/arch-guard-lite/actions/workflows/ci.yml) |
+| [k3s-gitops-security-starter](https://github.com/ggumul/k3s-gitops-security-starter) | Hardened K3s & Argo CD Kustomize baseline (PSS restricted, NetworkPolicy, CVE gate) | [![CI](https://github.com/ggumul/k3s-gitops-security-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/ggumul/k3s-gitops-security-starter/actions/workflows/ci.yml) |
 
 ## Selected Engineering Case Studies
 
