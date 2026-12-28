@@ -30,10 +30,10 @@ Production backend, web/mobile, and Kubernetes GitOps engineering based in South
 
 Client-side tools (no sign-in required, data stays in your browser):
 
-- [AI App Self-Audit](https://ggumul.com/en/tools/vibe-audit) — Pre-launch checklist for AI-generated web apps
-- [Offline CSV Reconciler](https://ggumul.com/en/tools/csv-reconcile) — Compare order and payment CSVs for missing, duplicated, or mismatched rows
-- [Scope & Quote Estimator](https://ggumul.com/en/tools/quote-scope) — Estimate fixed-scope work and delivery windows
-- [Interactive Backoffice Demo](https://ggumul.com/en/tools/demo-backoffice) — Try booking and operations admin workflows
+- [Vibe-coded app audit](https://lab.ggumul.com/en/tools/vibe-audit) — Free 15-point check before you launch an AI-built web app
+- [Payment and order CSV reconciler](https://lab.ggumul.com/en/tools/csv-reconcile) — Compare order and payment CSVs for missing, duplicated, or mismatched rows
+- [Project estimate](https://lab.ggumul.com/en/tools/quote-scope) — Estimate fixed-scope work and delivery windows
+- [Admin demo](https://lab.ggumul.com/en/tools/demo-backoffice) — Try booking and operations admin workflows
 
 ## Links & Contact
 
