@@ -32,8 +32,6 @@ Client-side tools (no sign-in required, data stays in your browser):
 
 - [Vibe-coded app audit](https://lab.ggumul.com/en/tools/vibe-audit) — Free 15-point check before you launch an AI-built web app
 - [Payment and order CSV reconciler](https://lab.ggumul.com/en/tools/csv-reconcile) — Compare order and payment CSVs for missing, duplicated, or mismatched rows
-- [Project estimate](https://lab.ggumul.com/en/tools/quote-scope) — Estimate fixed-scope work and delivery windows
-- [Admin demo](https://lab.ggumul.com/en/tools/demo-backoffice) — Try booking and operations admin workflows
 
 ## Links & Contact
 
