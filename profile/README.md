@@ -26,13 +26,6 @@ Production backend, web/mobile, and Kubernetes GitOps engineering based in South
 | [Order & Settlement System and Backups](https://ggumul.com/en/work/order-settlement-system) | Kotlin · Spring Boot · React · PostgreSQL | Added failed/unstarted batch alerts, periodic PostgreSQL restore checks, and Playwright E2E tests. |
 | [B2B SaaS Modules & Incident Fixes](https://ggumul.com/en/work/b2b-saas-backend) | Kotlin · NestJS · TypeScript · PostgreSQL · Redis | Fixed concurrency races, IDOR, batch N+1, connection saturation, and migrated to Redis Sentinel. |
 
-## Free Browser-Based Engineering Tools
-
-Client-side tools (no sign-in required, data stays in your browser):
-
-- [Vibe-coded app audit](https://lab.ggumul.com/en/tools/vibe-audit) — Free 15-point check before you launch an AI-built web app
-- [Payment and order CSV reconciler](https://lab.ggumul.com/en/tools/csv-reconcile) — Compare order and payment CSVs for missing, duplicated, or mismatched rows
-
 ## Links & Contact
 
 - Portfolio: https://ggumul.com/en
